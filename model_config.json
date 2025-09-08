@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "version": "3.0",
+    "last_updated": "2025-01-01",
+    "description": "Focus testing on DeepSeek V3, Qwen Coder, and GPT models",
+    "pricing_unit": "per_million_tokens",
+    "note": "Streamlined for January 2025 - excludes expensive Anthropic models"
+  },
+  "models": [
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-oss-120b",
+      "name": "GPT OSS 120B",
+      "cost_per_1m_input": 1.00,
+      "cost_per_1m_output": 1.00,
+      "context_window": 128000,
+      "enabled": true,
+      "note": "Large open-source GPT model - pricing will be fetched from API"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-235b-a22b-thinking-2507",
+      "name": "Qwen 3 235B Thinking",
+      "cost_per_1m_input": 2.00,
+      "cost_per_1m_output": 2.00,
+      "context_window": 128000,
+      "enabled": true,
+      "note": "Latest Qwen 3 with reasoning - pricing will be fetched from API"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen3-32b",
+      "name": "Qwen 3 32B",
+      "cost_per_1m_input": 0.30,
+      "cost_per_1m_output": 0.30,
+      "context_window": 128000,
+      "enabled": true,
+      "note": "Qwen 3 32B model - pricing will be fetched from API"
+    },
+    {
+      "provider": "openrouter",
+      "model": "deepseek/deepseek-v3",
+      "name": "DeepSeek V3",
+      "cost_per_1m_input": 0.14,
+      "cost_per_1m_output": 0.28,
+      "context_window": 64000,
+      "enabled": false,
+      "note": "Previous test - disabled"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen-2.5-coder-32b-instruct",
+      "name": "Qwen 2.5 Coder 32B",
+      "cost_per_1m_input": 0.18,
+      "cost_per_1m_output": 0.18,
+      "context_window": 128000,
+      "enabled": false,
+      "note": "Previous test - disabled"
+    },
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-4o",
+      "name": "GPT-4o",
+      "cost_per_1m_input": 2.50,
+      "cost_per_1m_output": 10.00,
+      "context_window": 128000,
+      "enabled": false,
+      "note": "Expensive - disabled for testing"
+    },
+    {
+      "provider": "openrouter",
+      "model": "openai/gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "cost_per_1m_input": 0.15,
+      "cost_per_1m_output": 0.60,
+      "context_window": 128000,
+      "enabled": false,
+      "note": "Previous test - disabled"
+    },
+    {
+      "provider": "openrouter",
+      "model": "qwen/qwen-2.5-72b-instruct",
+      "name": "Qwen 2.5 72B",
+      "cost_per_1m_input": 0.35,
+      "cost_per_1m_output": 0.40,
+      "context_window": 128000,
+      "enabled": false,
+      "note": "Disabled for testing"
+    },
+    {
+      "provider": "openrouter",
+      "model": "google/gemini-1.5-flash",
+      "name": "Gemini 1.5 Flash",
+      "cost_per_1m_input": 0.075,
+      "cost_per_1m_output": 0.30,
+      "context_window": 1000000,
+      "enabled": false,
+      "note": "Disabled for testing"
+    },
+    {
+      "provider": "openrouter",
+      "model": "meta-llama/llama-3.3-70b-instruct",
+      "name": "Llama 3.3 70B",
+      "cost_per_1m_input": 0.35,
+      "cost_per_1m_output": 0.40,
+      "context_window": 128000,
+      "enabled": false,
+      "note": "Disabled for testing"
+    },
+    {
+      "provider": "openrouter",
+      "model": "mistralai/ministral-3b",
+      "name": "Ministral 3B",
+      "cost_per_1m_input": 0.04,
+      "cost_per_1m_output": 0.04,
+      "context_window": 128000,
+      "enabled": false,
+      "note": "Disabled for testing"
+    }
+  ]
+}
